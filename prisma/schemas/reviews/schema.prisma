@@ -1,0 +1,12 @@
+model Review {
+  id         String   @id @default(uuid())
+  comment    String
+  rating     Int
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+  media_id   String
+  // user_id   String
+  // @@index([user_id])
+
+  @@index([media_id])
+}

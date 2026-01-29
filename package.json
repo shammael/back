@@ -1,0 +1,15 @@
+{
+  "name": "movie_time",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir=dist --target=bun --minify --minify-whitespace --miniy-syntax"
+  },
+  "dependencies": {
+    "effect": "^3.19.15",
+    "hono": "^4.11.6"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prisma": "^7.3.0"
+  }
+}
